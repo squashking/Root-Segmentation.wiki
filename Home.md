@@ -28,3 +28,16 @@ OUR PRODUCT adapts and validates proven research methods specifically to in situ
 | YangYi | Researcher, Developer |
 | Yihui | Researcher, Developer |
 | Zhizhao | Researcher, Developer |
+
+# Milestones
+
+| Deliverable | Sprint | Due Date |
+| ----------- | ------ | -------- | 
+| Familiraise with existing research | Sprint | |
+| Configure and Train Models | Sprint 1 | |
+| Evaluate and Improve tools | Sprint 2 | |
+| Document and Report findings | Sprint 3 | |
+
+# User Stories
+
+<iframe width="768" height="432" src="https://miro.com/app/live-embed/uXjVJYtHnZU=/?embedMode=view_only_without_ui&moveToViewport=-573,-975,2732,1660&embedId=171631967088" frameborder="0" scrolling="no" allow="fullscreen; clipboard-read; clipboard-write" allowfullscreen></iframe>
