@@ -39,5 +39,5 @@ OUR PRODUCT adapts and validates proven research methods specifically to in situ
 | Document and Report findings | Sprint 6 | 23rd Oct 2025 |
 
 # User Stories
+<img width="1314" height="797" alt="Screenshot 2025-08-07 at 7 14 49 am" src="https://github.com/user-attachments/assets/09c7b4cb-5a4b-4cb9-a128-4bd4c8909eeb" />
 
-<iframe width="768" height="432" src="https://miro.com/app/live-embed/uXjVJYtHnZU=/?embedMode=view_only_without_ui&moveToViewport=-573,-975,2732,1660&embedId=171631967088" frameborder="0" scrolling="no" allow="fullscreen; clipboard-read; clipboard-write" allowfullscreen></iframe>
