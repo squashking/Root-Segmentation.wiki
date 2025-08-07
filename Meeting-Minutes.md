@@ -6,7 +6,7 @@ Introduction - How is everyone going/feeling
 Client provides a GPU to use and is tested on multiple computers
 
 **Questions for client:**
-- 
+- ddddd
 
 **Client feedback:**
 - Client is happy about the current work we have delivered and wants us to make sure we have a deep understanding of the next steps by end of today.
