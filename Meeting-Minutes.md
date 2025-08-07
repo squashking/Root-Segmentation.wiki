@@ -16,6 +16,11 @@ Client provides a GPU to use and is tested on multiple computers
 - Might have to choose an alternative tool/repo from one of the papers explored by songshen
 - Client says they don’t want papers published before 2020 to be reviewed.
 
+### Action items:
+- Test out other models in the RPT Repo
+- Fix issues with black images when testing
+- Review the expanded research as a group
+
 ## Client weekly meeting week2  
 _(31/07/2025 10:00am-11:00am)_
 
@@ -30,6 +35,9 @@ Questions for client:
 
 Risks brought up:
 - What happens if we can't get the GPU Requirements for the tools
+
+### Action items:
+- Test out if the segmentation works with regular GPU
 
 ## Client weekly meeting week1  
 _(24/07/2025 10:00am-11:00am)_
@@ -68,9 +76,11 @@ Project duration: one semester
 References 
 
 Paper: https://onlinelibrary.wiley.com/doi/full/10.1111/pbi.70040 
-
 Github: https://github.com/shijiawei124/RPT 
-
 Paper: https://www.sciencedirect.com/science/article/pii/S2643651524001638 
-
 Github: https://github.com/jiwd123/improved_unet
+
+### Action items:
+- Setup project and deliverables
+- Conduct planning poker and estimation of tasks
+- Read research papers
