@@ -8,6 +8,7 @@ Client provides a GPU to use and is tested on multiple computers
 **Questions for client:**
 - Will we have to train our own model? Yes
 - The code of the 2nd paper is incomplete. Only contains one model of the 3 which should be there? It's challenging but its great work you can do to solve the problem yourselves.
+- Results of the initial predict, are they satisfactory? No
 
 **Client feedback:**
 - Client is happy about the current work we have delivered and wants us to make sure we have a deep understanding of the next steps by end of today.
