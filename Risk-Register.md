@@ -14,7 +14,7 @@
 
 # Sprint 5
 
-##identified Risk #1
+## identified Risk #1
 **Risk** Client doesn't provide data on time.
 
 # Sprint 6
