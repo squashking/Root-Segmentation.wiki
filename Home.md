@@ -41,6 +41,10 @@ OUR PRODUCT adapts and validates proven research methods specifically to in situ
 # User Stories
 <img width="905" height="552" alt="Screenshot 2025-08-28 at 2 38 32 pm" src="https://github.com/user-attachments/assets/59c82987-b87a-4d7b-b452-3dd8e41d74f6" />
 
+#1 As a plant researcher, I want to review the two research papers and their corresponding codebases so that I can understand the existing approaches to root segmentation and identify methods to adapt for my dataset.
+
+#2 As a plant researcher, I want to set up the segmentation tools from the research papers on my local environment so that I can run the segmentation locally, test their models, and reproduce their results as a foundation for the future training.
+
 #3 As a plant researcher, I want to label root images by creating binary masks that distinguish roots from soil so that the dataset can be used to train segmentation models accurately.
 
 #3.5 As a plant researcher, I want to verify the labelled root images for accuracy and consistency so that I can ensure the training data is reliable and scientifically valid.
