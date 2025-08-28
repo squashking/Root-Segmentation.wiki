@@ -28,10 +28,10 @@
 **Mitigation Strategy:** If this is the case, then we can pivot to using pedalseq because RPT is based on an enhanced version of pedalseq so the results will not be too catastrophically different.
 
 ## identified Risk #3
-**Risk** Scope creep - Client asks for more deliverables
-**Mitigation Strategy:** 
+**Risk** Scope creep - Client asks for more deliverables or changes their expectations last minute.
+**Mitigation Strategy:** We are making sure to confirm the client's expectations regularly and also keeping traceability of their acceptance.
 
 ## identified Risk #4
 **Risk** Training goes well, but testing fails
-**Mitigation Strategy:** 
+**Mitigation Strategy:** This is part of the project. If testing fails, then it is not the desired output but an understandable one that can be reported on.
 
