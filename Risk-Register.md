@@ -19,19 +19,19 @@
 
 # Sprint 6
 
-##identified Risk #1
+## identified Risk #1
 **Risk** Client doesn't provide data on time.
 **Mitigation Strategy:** Should the client not provide an additional dataset, then we will proceed to train the model with our existing labeled data.
 
-##identified Risk #2
+## identified Risk #2
 **Risk** RPT model cannot be trained with our dataset
 **Mitigation Strategy:** If this is the case, then we can pivot to using pedalseq because RPT is based on an enhanced version of pedalseq so the results will not be too catastrophically different.
 
-##identified Risk #3
+## identified Risk #3
 **Risk** Scope creep - Client asks for more deliverables
 **Mitigation Strategy:** 
 
-##identified Risk #4
+## identified Risk #4
 **Risk** Training goes well, but testing fails
 **Mitigation Strategy:** 
 
