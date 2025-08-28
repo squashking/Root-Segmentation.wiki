@@ -41,4 +41,10 @@ OUR PRODUCT adapts and validates proven research methods specifically to in situ
 # User Stories
 <img width="905" height="552" alt="Screenshot 2025-08-28 at 2 38 32 pm" src="https://github.com/user-attachments/assets/59c82987-b87a-4d7b-b452-3dd8e41d74f6" />
 
+#3 As a plant researcher, I want to label root images by creating binary masks that distinguish roots from soil so that the dataset can be used to train segmentation models accurately.
 
+#3.5 As a plant researcher, I want to verify the labelled root images for accuracy and consistency so that I can ensure the training data is reliable and scientifically valid.
+
+#4 As a plant researcher, I want to train a segmentation model using the labelled dataset so that the model can learn to automatically identify roots in new soil images. 
+
+#5 As a plant researcher, I want to test the trained model on a batch of unseen root images so that I can evaluate its performance and confirm it produces accurate segmented binary masks.
