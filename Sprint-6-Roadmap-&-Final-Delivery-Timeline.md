@@ -13,7 +13,7 @@
 - Finish training  
 - Handover:
   - User guide for labeling tools: **SegMATE**, **Photoshop**, **Songshen Method**, **Manual Drawing Tools**, etc
-  - User guide for our trained models: **RPT**, **SegFormer**
+  - User guide for our trained models: **RPT**
   - Notes for Students  
   - Notes for Clients  
 
