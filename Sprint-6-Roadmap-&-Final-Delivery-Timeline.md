@@ -20,6 +20,7 @@
 # Week 10-12 Timeline
 ## Week 10
 | Item | Due Date | Done |
+| ----------- | ---- | --- |
 | Complete Dataset #2 Labelling | 5/10/25 |  |
 | Draft Scripts Due | 6/10/25 |  |
 | Training models #1.5, #2 | 6/10/25 |  |
