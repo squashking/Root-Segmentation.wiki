@@ -58,7 +58,31 @@ For similar adjustments without PS: <https://www.photopea.com/>
 - **Image → Adjustments → Threshold**
 
 ### Manual Drawing Tools
-*(to be added)*
+#### Drawing using Photoshop and Huashijie Pro on Pad
+Based on the result from **Songshen Method, Step 2**, the mask is further refined as follows:
+
+**Step 1: Create a distinguishable color difference between the roots and the mask**
+- Open the original image and the mask in the same document.
+- Place the original image on the lower layer and the mask on the upper layer.
+- Select the mask layer.
+- Go to **Menu → Select → Color Range**. Use the Eyedropper tool to click the white area and adjust **Fuzziness** until the white area is fully selected.
+- Confirm to get a marching ants selection (the white area is selected).
+- Create a new layer and fill it with red or blue (**Shift+F5 → Use: Foreground Color**).
+- Deselect the selection (**Ctrl+D**).
+
+Now the white mask becomes a colored mask (e.g., blue) for easier refinement.
+
+**Step 2: Add missing fine roots manually**
+- Merge the blue mask and the original image into one layer and set the blue layer’s transparency to **50%** so the roots are visible.
+- Add the missing fine roots by hand-drawing blue lines using the **Huashijie Pro** app on an Android pad.
+- Save the refined blue mask and use Photoshop to resize it back to **3456×5184** to avoid mismatch problems.
+- Use the script **convert_colored_mask_to_binary.ipynb** to convert the blue mask back into a binary mask. This completes the refinement.
+
+**Step 3: Confirm the labelling result**
+- Open the final binary mask in **SegMATE** to verify that all roots are detected and no unwanted regions are included.
+- If unwanted strokes are present, open the mask in Photoshop, set the pen color to black, and draw over the unwanted areas to remove them.
+
+## User guide for our trained models: RPT
 
 ## User guide for our trained models: RPT
 *(to be added)*
