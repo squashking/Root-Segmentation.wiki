@@ -5,7 +5,28 @@ This page will provide the handover materials for this project.
 ## User guide for labeling tools
 
 ### SegMATE
-*(to be added)*
+
+#### 1. Drawing a Box
+- Hold **Ctrl**  
+- Drag the mouse and release  
+- *(Optional)* Hold **Shift** to add multiple boxes  
+
+#### 2. Clicking a Point
+- Hold **Ctrl**  
+- Left-click for **positive points**  
+- Right-click for **negative points**  
+- *(Optional)* Hold **Shift** to add multiple points  
+
+#### 3. Drawing Multiple Boxes in a Region of Interest Automatically
+- Hold **Alt**  
+- Drag the mouse to draw a loop enclosing the region of interest  
+- Release the mouse  
+
+#### 4. Important Notes
+- Always switch on **“split” mode** for root segmentation.  
+  - To check if you are in split mode, press **Ctrl + Space** (this also toggles the prompt type between *point* and *box*).  
+- Always **export both the prompts and the mask** when you finish.  
+  - The prompt file is essential if you want to modify the segmentation later.  
 
 ### Photoshop
 *(to be added)*
@@ -43,7 +64,7 @@ This page will provide the handover materials for this project.
 #### Step 3: Noise Filtering in Colab
 - Copy code from **noiseRemover.ipynb** (GitHub) into **Google Colab**.
 - Upload the PNG from the previous step.
-- Update the filename in code and set `min_area = 125`.
+- Update the filename in code and set `min_area ≈ 125`.
 - Run to remove noise while preserving details.
 - Save the output as **root_mask_filtered.png**; optionally do a final clean-up in Photoshop.
 
@@ -93,10 +114,8 @@ Here is steps of using Gimp to visualize your segmentation results (segmentation
 5. Ctrl + C (copy)
 6. Ctrl + V (paste), a new layer will be created on the top with the roots in foreground color, you can change the transparency of this layer to semi-transparent
 7. Remove the mask layer below
-8. Click “Select (menu)” → None , now you should see the original RGB image with the roots enhanced in foreground color
+8. Click “Select (menu)” → None, now you should see the original RGB image with the roots enhanced in foreground color
 
-
-## User guide for our trained models: RPT
 
 ## User guide for our trained models: RPT
 *(to be added)*
