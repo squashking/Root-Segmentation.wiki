@@ -82,6 +82,20 @@ Now the white mask becomes a colored mask (e.g., blue) for easier refinement.
 - Open the final binary mask in **SegMATE** to verify that all roots are detected and no unwanted regions are included.
 - If unwanted strokes are present, open the mask in Photoshop, set the pen color to black, and draw over the unwanted areas to remove them.
 
+### GIMP
+
+Here is steps of using Gimp to visualize your segmentation results (segmentation quality check), Very Very simple, detailed steps:
+ 
+1. File → Open original RGB image
+2. File → "Open as layers" and select the binary mask image
+3. Click “Select” → “By color”, click the white area (roots) in the mask image
+4. Click “Edit” → File with FG (Foreground) color (e.g., blue), you need to set the foreground color beforehand
+5. Ctrl + C (copy)
+6. Ctrl + V (paste), a new layer will be created on the top with the roots in foreground color, you can change the transparency of this layer to semi-transparent
+7. Remove the mask layer below
+8. Click “Select (menu)” → None , now you should see the original RGB image with the roots enhanced in foreground color
+
+
 ## User guide for our trained models: RPT
 
 ## User guide for our trained models: RPT
