@@ -52,3 +52,13 @@ OUR PRODUCT adapts and validates proven research methods specifically to in situ
 #4 As a plant researcher, I want to train a segmentation model using the labelled dataset so that the model can learn to automatically identify roots in new soil images. 
 
 #5 As a plant researcher, I want to test the trained model on a batch of unseen root images so that I can evaluate its performance and confirm it produces accurate segmented binary masks.
+
+#6 As a plant researcher, I want to tweak the model parameters (such as learning rate, batch size) so that I can optimize segmentation performance on my dataset.
+
+#7 As a plant researcher, I want to compare segmentation results across the 2 different datasets so that I can assess which of the trained models is better on which specific images.
+
+#8 As a plant researcher, I want to flag and refine poor segmentation labelling results so that I can make sure the model gets trained on accurate and reliable labelled images.
+
+#9 As a plant researcher, I want to compare the performance of the two segmentation tools (from the research papers) so that I can determine which approach is more effective for in situ root image analysis.
+
+#10 As a plant researcher, I want to evaluate the final trained models against the project’s success criteria so that I can validate whether they produce reliable segmented binary masks suitable for large-scale root phenotyping.
