@@ -20,22 +20,22 @@
 # Sprint 6
 
 ## identified Risk #1
-**Risk** Client doesn't provide data on time.
+**Risk** Client doesn't provide data on time.<br/>
 **Mitigation Strategy:** Should the client not provide an additional dataset, then we will proceed to train the model with our existing labeled data.
 
 ## identified Risk #2
-**Risk** RPT model cannot be trained with our dataset
+**Risk** RPT model cannot be trained with our dataset<br/>
 **Mitigation Strategy:** If this is the case, then we can pivot to using pedalseq because RPT is based on an enhanced version of pedalseq so the results will not be too catastrophically different.
 
 ## identified Risk #3
-**Risk** Scope creep - Client asks for more deliverables or changes their expectations last minute.
+**Risk** Scope creep - Client asks for more deliverables or changes their expectations last minute.<br/>
 **Mitigation Strategy:** We are making sure to confirm the client's expectations regularly and also keeping traceability of their acceptance.
 
 ## identified Risk #4
-**Risk** Training goes well, but testing fails
+**Risk** Training goes well, but testing fails<br/>
 **Mitigation Strategy:** This is part of the project. If testing fails, then it is not the desired output but an understandable one that can be reported on.
 
 ## identified Risk #5
-**Risk** Client Feedback - Client is very slow in providing feedback, this can be a problem because we do not know if the labelling is to the clients satisfaction
+**Risk** Client Feedback - Client is very slow in providing feedback, this can be a problem because we do not know if the labelling is to the clients satisfaction<br/>
 **Mitigation Strategy:** We are to use SegMATE to check on the acceptance of our labelling. If there is a disagreement of the acceptance from segmate and the client then we will show the acceptance from SegMATE.
 
