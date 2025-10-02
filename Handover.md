@@ -12,7 +12,7 @@ This page will provide the handover materials for this project.
 
 ### Songshen Method
 
-#### Image Preprocessing
+#### Step 1: Image Preprocessing
 - Go to <https://liblib.art/sd> and sign in or sign up using WeChat.
 - Scroll down and click **ControlNet**, then upload the original image.
 - Tick **Enable**, **Perfect Pixel**, and **Allow Preview**.
@@ -23,7 +23,7 @@ This page will provide the handover materials for this project.
 - Return to **ControlNet** and save the image from **Preprocessor Preview** (flip vertically if needed).
 - If you don’t use WeChat, use <https://www.shakker.ai/sd>, which achieves the same effect.
 
-#### Adjustments in Photoshop (PS)
+#### Step 2: Adjustments in Photoshop (PS)
 1. Open the preprocessed image in Photoshop. Press **Ctrl+J** to duplicate the layer, then hide **Layer 0** (the original).
 2. Go to **Image → Adjustments → Brightness/Contrast**, set **Contrast = 100**.
 3. Open the **Channels** panel. Identify the channel with best contrast (e.g., **Green**), right-click it, and **Duplicate Channel**.
@@ -40,14 +40,14 @@ This page will provide the handover materials for this project.
 10. Compare with the original in another layer; tweak via **History** if needed.
 11. Save as **PNG (no compression)**.
 
-#### Noise Filtering in Colab
+#### Step 3: Noise Filtering in Colab
 - Copy code from **noiseRemover.ipynb** (GitHub) into **Google Colab**.
 - Upload the PNG from the previous step.
 - Update the filename in code and set `min_area = 125`.
 - Run to remove noise while preserving details.
 - Save the output as **root_mask_filtered.png**; optionally do a final clean-up in Photoshop.
 
-#### Updated Adjustments in Photoshop (PS) (Photopea)
+#### Updated Step 2: Updated Adjustments in Photoshop (PS) (Photopea)
 For similar adjustments without PS: <https://www.photopea.com/>
 - **Select → Focus Area**
 - **Image → Adjustments → Desaturate**
