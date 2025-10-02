@@ -35,3 +35,7 @@
 **Risk** Training goes well, but testing fails
 **Mitigation Strategy:** This is part of the project. If testing fails, then it is not the desired output but an understandable one that can be reported on.
 
+# identified Risk #5
+**Risk** Client Feedback - Client is very slow in providing feedback, this can be a problem because we do not know if the labelling is to the clients satisfaction
+**Mitigation Strategy:** We are to use SegMATE to check on the acceptance of our labelling. If there is a disagreement of the acceptance from segmate and the client then we will show the acceptance from SegMATE.
+
