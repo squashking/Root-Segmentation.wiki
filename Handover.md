@@ -29,7 +29,17 @@ This page will provide the handover materials for this project.
   - The prompt file is essential if you want to modify the segmentation later.  
 
 ### Photoshop
-*(to be added)*
+1. Open the raw image with Photoshop
+2. Create a new layer and focus on it (avoiding drawing on the raw image layer)
+3. Fill the new layer with pure black (rgb(0,0,0))
+4. Adjust the opacity of the new layer to 35%
+5. Use the Pencil tool to draw the roots with pure white (rgb(255,255,255))
+6. Export the new layer in PNG format
+
+#### Useful shortcuts
+- Ctrl + Scroll wheel to scroll horizontally
+- Alt + Scroll wheel to zoom in or out
+- Ctrl + C to undo and Ctrl + Shift + C to redo
 
 ### Songshen Method
 
