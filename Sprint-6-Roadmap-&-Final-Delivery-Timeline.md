@@ -33,7 +33,9 @@
 
 ## Week 11
 - No tutor meeting  
+- Reflection (all students, individual), 10%, due Friday 31 October. 
 
 ## Week 12
+- Sprint Grade Case (all teams, group), 30%, due Sunday 2 November (template on Wattle).
 - Final Delivery due
 - Final Showcase Tue 12-2pm 
