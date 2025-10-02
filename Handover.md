@@ -128,7 +128,37 @@ Here is steps of using Gimp to visualize your segmentation results (segmentation
 
 
 ## User guide for our trained models: RPT
-*(to be added)*
+
+### Preparing the Dataset
+- Place the **original images** and **masks** into the two designated folders (they must match as shown in the reference example).  
+- Ensure that the **image filenames** and **mask filenames** are the same.  
+<img width="381" height="156" alt="image" src="https://github.com/user-attachments/assets/fdbe6216-afe1-4fbd-8aa2-1454ebb1ca94" />
+
+- Run `check_dataset_en.py` to validate the dataset.  
+  - If all data formats are correct, you will see a confirmation message.
+<img width="865" height="344" alt="image" src="https://github.com/user-attachments/assets/424f9a35-0c0f-4fa3-8d97-9a1529edcfd5" />
+
+
+### Training
+- Open the **GUI** and switch to the **training interface**.  
+- Note: Only **GPU training** is supported.  
+- Choose appropriate parameters.  
+- Start training.
+<img width="865" height="513" alt="image" src="https://github.com/user-attachments/assets/50bd7d92-3be8-4918-b5fe-fa277bdd7b2a" />
+  
+
+### Output
+- The training produces a file in **`.pdparams` format**.  
+- This output file can be used directly for **prediction**.
+<img width="967" height="2296" alt="image" src="https://github.com/user-attachments/assets/f471cb3d-0588-4e73-af9b-b1e8ea0f0131" />
+  
+
+### Result
+*Example result screenshot*  
+<img width="611" height="407" alt="image" src="https://github.com/user-attachments/assets/03dc77b9-ebad-471f-b012-6bf0141e3b87" />
+<img width="616" height="411" alt="image" src="https://github.com/user-attachments/assets/9aa239a7-b857-4f50-848e-64fbc5e20580" />
+
+
 
 # Notes for Students
 *(to be added)*
