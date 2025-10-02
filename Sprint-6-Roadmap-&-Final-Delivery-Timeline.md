@@ -38,5 +38,5 @@
 
 ## Week 12
 - Sprint Grade Case (all teams, group), 30%, due Sunday 2 November (template on Wattle).
-- Final Delivery due
+- Final Delivery due, 15%, Thursday 23 Oct
 - Final Showcase Tue 12-2pm 
