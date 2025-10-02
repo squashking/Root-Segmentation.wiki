@@ -20,13 +20,14 @@
 # Week 10-12 Timeline
 ## Week 10
 | Item | Due Date | Done |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| Complete Dataset #2 Labelling | 5/10/25 |  |
+| Draft Scripts Due | 6/10/25 |  |
+| Training models #1.5, #2 | 6/10/25 |  |
+| Poster content Due | 7/10/25 |  |
+| Final Script Due | 8/10/25 |  |
+| Filming | 9/10/25 |  |
 | Show the handover delivery plan (repo needs to have a clear README.md and a user guide to use the tool/model, handover notes, etc) | 9/10/25 |  |
+| Editied Video Due | 10/10/25 |  |
 | Deliver Poster & Pitch | 10/10/25 | | 
 
 ## Week 11
