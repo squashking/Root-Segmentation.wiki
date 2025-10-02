@@ -2,6 +2,11 @@
 
 ## Sprint 5
 
+| Item | Raised by |Feedback recieved |
+| ----------- | ---- | ------------- |
+| Is this labelling fine? this is made by photoshop <br/> <img width="156" height="214" alt="image" src="https://github.com/user-attachments/assets/c5d2ba02-b4b6-4a25-bd36-15bc0be1da5a" /> | Songshen | Thanks Songshen. It looks like you included too many sands. |
+| Just want to verify the acceptance of this <br/> <img width="156" height="214" alt="image" src="https://github.com/user-attachments/assets/74899f57-63e8-4e70-b983-1df389848e5e" /> | Songshen | Looks good. But you need to check by superimposing the mask on the original image. |
+
 ## Sprint 6
 
 | Item | Raised by |Feedback recieved |
