@@ -1,4 +1,21 @@
 ## Client weekly meeting week8
+_(02/10/2025 10:00am-11:00am)_
+
+Introduction - How is everyone going/feeling
+
+Client checks in on the progress of the revised labelling and the training. Grace updates the client on labelling progress, Yihui shows the trained model and how it works.
+
+**Questions for client:**
+- 
+
+**Client feedback:**
+- Client mentioned that he will be on holiday from the 17th of October.
+
+### Action items:
+- Finish labelling
+- Start training the second dataset
+
+## Client weekly meeting week8
 _(25/09/2025 10:00am-11:00am)_
 
 Introduction - How is everyone going/feeling
