@@ -1,4 +1,4 @@
-## Client weekly meeting week7
+## Client weekly meeting week8
 _(25/09/2025 10:00am-11:00am)_
 
 Introduction - How is everyone going/feeling
@@ -16,7 +16,7 @@ Client provides a new version of SegMATE - New version can now check the labelli
 - Continue labelling
 - Start training the first dataset
 
-## Client weekly meeting week6  
+## Client weekly meeting week7  
 _(18/09/2025 10:00am-11:00am)_
 
 Introduction - How is everyone going/feeling
@@ -33,7 +33,7 @@ Client provides a new version of SegMATE - New version can use the boxes for lab
 ### Action items:
 - Continue labelling
 
-## Client weekly meeting week2  
+## Client weekly meeting week4  
 _(31/07/2025 10:00am-11:00am)_
 
 Introduction - How is everyone going/feeling
