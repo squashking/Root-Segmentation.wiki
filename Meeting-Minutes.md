@@ -1,3 +1,56 @@
+## Client weekly meeting week7
+_(25/09/2025 10:00am-11:00am)_
+
+Introduction - How is everyone going/feeling
+
+Client provides a new version of SegMATE - New version can now check the labelling accuracy and can be used for acceptance criteria.
+
+**Questions for client:**
+- How does the SegMATE checking work?
+- Do all labelling need to be revisted to pass the SegMATE labelling?
+
+**Client feedback:**
+- Client is not happy with the method for labelling, prefers manual or using segMate + manual
+
+### Action items:
+- Continue labelling
+- Start training the first dataset
+
+## Client weekly meeting week6  
+_(18/09/2025 10:00am-11:00am)_
+
+Introduction - How is everyone going/feeling
+
+Client provides a new version of SegMATE - New version can use the boxes for labelling a little bit better.
+
+**Questions for client:**
+- What format will the trained model need to be provided in?
+- How can we label the data without manual labelling?
+
+**Client feedback:**
+- Client is happy with the labelling speed but thinks the labelling can be improved.
+
+### Action items:
+- Continue labelling
+
+## Client weekly meeting week2  
+_(31/07/2025 10:00am-11:00am)_
+
+Introduction - How is everyone going/feeling
+
+Questions for client:
+- Who are direct users for? (Users)
+- Specific use cases?
+- What are the benefits of this?
+- What are competitive options?
+- Are there any risks that you are aware of right now?
+
+Risks brought up:
+- What happens if we can't get the GPU Requirements for the tools
+
+### Action items:
+- Test out if the segmentation works with regular GPU
+
 ## Client weekly meeting week3  
 _(07/08/2025 10:00am-11:00am)_
 
