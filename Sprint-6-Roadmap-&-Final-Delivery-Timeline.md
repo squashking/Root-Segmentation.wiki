@@ -19,8 +19,15 @@
 
 # Week 10-12 Timeline
 ## Week 10
-- Show the handover delivery plan (repo needs to have a clear README.md and a user guide to use the tool/model, handover notes, etc)
-- Poster and pitch due  
+| Item | Due Date | Done |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+| Show the handover delivery plan (repo needs to have a clear README.md and a user guide to use the tool/model, handover notes, etc) | 9/10/25 |  |
+| Deliver Poster & Pitch | 10/10/25 | | 
 
 ## Week 11
 - No tutor meeting  
