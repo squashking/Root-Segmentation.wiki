@@ -1,11 +1,70 @@
 This page will provide the handover materials for this project.
 
 # Methodology
+
 ## User guide for labeling tools
+
 ### SegMATE
+*(to be added)*
+
 ### Photoshop
+*(to be added)*
+
 ### Songshen Method
+
+#### Image Preprocessing
+- Go to <https://liblib.art/sd> and sign in or sign up using WeChat.
+- Scroll down and click **ControlNet**, then upload the original image.
+- Tick **Enable**, **Perfect Pixel**, and **Allow Preview**.
+- Under **Control Type**, select **Lineart**.
+- For **Preprocessor**, select **Invert**.
+- For **Ending Control Step**, set **1**.
+- Click **Run & Preview** on the right side of the Preprocessor section.
+- Return to **ControlNet** and save the image from **Preprocessor Preview** (flip vertically if needed).
+- If you don’t use WeChat, use <https://www.shakker.ai/sd>, which achieves the same effect.
+
+#### Adjustments in Photoshop (PS)
+1. Open the preprocessed image in Photoshop. Press **Ctrl+J** to duplicate the layer, then hide **Layer 0** (the original).
+2. Go to **Image → Adjustments → Brightness/Contrast**, set **Contrast = 100**.
+3. Open the **Channels** panel. Identify the channel with best contrast (e.g., **Green**), right-click it, and **Duplicate Channel**.
+4. With the duplicated channel selected: **Ctrl+A** (Select All), **Ctrl+C** (Copy). Switch back to **Layers**, **Paste**, and hide the original duplicate layer so you only work on the pasted channel copy.
+5. Go to **Image → Adjustments → Levels**:
+   - Right slider ≈ **237**
+   - Left slider ≈ **55**
+   - Mid slider ≈ **0.85**
+   - Use **Preview** to check results.
+6. Go to **Filter → Sharpen → Smart Sharpen**. Set **Radius ≈ 7.5** (range 5–10). Zoom in to inspect both thick and thin roots.
+7. Go to **Filter → Other → High Pass**. Set **Radius ≈ 50** (range 40–60).
+8. Go to **Image → Adjustments → Invert** (roots become white).
+9. Go to **Image → Adjustments → Threshold**. Increase threshold (e.g., **162**) while zoomed in to validate details.
+10. Compare with the original in another layer; tweak via **History** if needed.
+11. Save as **PNG (no compression)**.
+
+#### Noise Filtering in Colab
+- Copy code from **noiseRemover.ipynb** (GitHub) into **Google Colab**.
+- Upload the PNG from the previous step.
+- Update the filename in code and set `min_area = 125`.
+- Run to remove noise while preserving details.
+- Save the output as **root_mask_filtered.png**; optionally do a final clean-up in Photoshop.
+
+#### Updated Adjustments in Photoshop (PS) (Photopea)
+For similar adjustments without PS: <https://www.photopea.com/>
+- **Select → Focus Area**
+- **Image → Adjustments → Desaturate**
+- **Filter → Sharpen → Smart Sharpen** (Amount = 250, Radius = 3)
+- **Image → Adjustments → Brightness/Contrast**
+- **Image → Adjustments → Levels**
+- **Image → Adjustments → Invert**
+- **Image → Adjustments → Threshold**
+
 ### Manual Drawing Tools
+*(to be added)*
+
 ## User guide for our trained models: RPT
+*(to be added)*
+
 # Notes for Students
+*(to be added)*
+
 # Notes for Client
+*(to be added)*
