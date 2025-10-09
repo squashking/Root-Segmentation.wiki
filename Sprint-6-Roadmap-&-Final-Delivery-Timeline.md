@@ -40,3 +40,14 @@
 - Sprint Grade Case (all teams, group), 30%, due Sunday 2 November (template on Wattle).
 - Final Delivery due, 15%, Thursday 23 Oct
 - Final Showcase Tue 12-2pm 
+
+# Sprint 6 Retrospective
+**What went well**
+* Division of tasks was good.
+* Completion tracking was good and easy to keep track of.
+* Team communication good on TEAMS
+* Client communication good on TEAMS
+
+
+**What can be improved**
+* Have a more in depth acceptance criteria for the labelling. Client changed his mind on the requirements acceptance. Maybe show pictures of root comparisons.
