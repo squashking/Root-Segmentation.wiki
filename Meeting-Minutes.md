@@ -1,3 +1,37 @@
+## Client weekly meeting week11
+_(16/10/2025 10:00am-11:00am)_
+
+Introduction - Last meeting for the semester! How is everyone going/feeling
+
+Client announces that this meeting will be the last of the semester and thanks everyone for their work this semester. He also checks in on the progress of the final report. He announces that he will be hiring one student from the team. Individual team member checks proceed.
+
+**Questions for client:**
+- Do you have any specific requirements or format for the report?
+
+**Client feedback:**
+- Client reminded everyone that he will be on holiday from the 17th of October and hasn’t had a chance to review the code submitted yet.
+
+### Action items:
+- Finish report
+- Start sprint grade case
+
+## Client weekly meeting week10
+_(09/10/2025 10:00am-11:00am)_
+
+Introduction - Final day for sprint 6! How is everyone going/feeling
+
+Client checks in on the progress of the revised labelling and the models. He reiterates the importance of having the model converted to ONNX format. He also provides a tour of the APPN plant facility and walks us through the work being conducted.
+
+**Questions for client:**
+- Technical questions about the ONNX format
+
+**Client feedback:**
+- Client said he is happy with the recent labelling provided and one of the provided models works and the 2nd doesn’t work on his computer and might need revision
+
+### Action items:
+- Finish model conversion to onnx
+- Review 2nd model
+
 ## Client weekly meeting week9
 _(02/10/2025 10:00am-11:00am)_
 
