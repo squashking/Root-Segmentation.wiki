@@ -50,17 +50,38 @@ Client provides a new version of SegMATE - New version can use the boxes for lab
 ### Action items:
 - Continue labelling
 
+## Client weekly meeting week5  
+_(21/08/2025 10:00am-11:00am)_
+
+Introduction - How is everyone going/feeling
+
+Updates to client:
+Since the client provided the first data set last week’s afternoon, we starting working on them using different labelling methods. Many of us tried SegMate but it did not work well as expected. We also tried Root Painter for labelling, but it did not work properly.
+
+Client’s response:
+The client updated SegMATE and this time it will not freeze the window during usage. He also suggested that if SegMATE does not work well, we can try other labelling tools such as PaddleSeg and Label Studio. 
+
+Questions for client:
+-	Do we need to label images with almost no roots?
+-	Can we crop the images and label then separately?
+-	If we want to do manual labelling, can you provide us with PS?
+-	Since we need to fulfill the requirements of Tech Launcher program, can we do any coding work? 
+
+### Action items:
+Allocating labelling tasks and starting to work on the first data set using SegMATE and PS. 
+
 ## Client weekly meeting week4  
-_(31/07/2025 10:00am-11:00am)_
+_(14/08/2025 10:00am-11:00am)_
 
 Introduction - How is everyone going/feeling
 
 Questions for client:
-- Who are direct users for? (Users)
+- Who are the direct users for? (Users)
 - Specific use cases?
 - What are the benefits of this?
 - What are competitive options?
 - Are there any risks that you are aware of right now?
+- When can we get the data to label?
 
 Risks brought up:
 - What happens if we can't get the GPU Requirements for the tools
