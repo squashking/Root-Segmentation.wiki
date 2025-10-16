@@ -84,6 +84,27 @@ Client provides a new version of SegMATE - New version can use the boxes for lab
 ### Action items:
 - Continue labelling
 
+## Client weekly meeting week6  
+_(28/08/2025 10:00am-11:00am)_
+
+Introduction - How is everyone going/feeling
+
+Updates to client:
+SegMate, PaddleSeg and Label Studio did not work well. Most of us moved to manual labelling using PS or drawing by hands on Pads.
+
+Questions for client:
+- What is the ground truth looks like/what is the acceptance criteria of labelling results?
+- How can we check once we have labelled the data?
+- When can we be provided with the second data set?
+- What is ONNX model and how’s our work related to it?
+- The current labelling methods are too time-consuming; do we have to label all the data from the first data set? 
+
+Client’s response:
+Labelling results should include all the roots but no sand or rocks from the background. Can use GIMP to double check the labelling results.
+
+### Action items:
+Tried GIMP to check labelling results and continue to work on labelling the first data while trying to figure out more efficient ways of labelling.
+
 ## Client weekly meeting week5  
 _(21/08/2025 10:00am-11:00am)_
 
