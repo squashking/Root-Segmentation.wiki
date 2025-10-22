@@ -7,9 +7,10 @@ This handover document provides all materials, insights, and guidance necessary 
 
 ### 2.1 Client Notes
 #### Overview of project objectives, scope, and key milestones achieved.  
-This semester, we worked on delivering 2 trained ONNX models based on the RPT Toolbox. As part of this process, we undertook Manual labelling of over 100+ images using various methods and provided the labelled images as a deliverable item. Additionally, we developed several manual labelling methods and also have provided documentation for all steps of the project including how to train the models.
+This semester, we worked on delivering 2 trained ONNX models based on the RPT Toolbox. As part of this process, we undertook Manual labelling of over 100+ images using various methods and provided the labelled images as a deliverable item. Additionally, we developed several manual labelling methods and also have provided documentation for all steps of the project, including how to train the models.
 
-A full list of deliverables and milestones achieved can be found here: [Roadmap & Final delivery](https://github.com/squashking/Root-Segmentation/wiki/Roadmap-&-Final-Delivery-Timeline)
+* Our final report can be found here: 
+* A full list of deliverables and milestones achieved can be found here: [Roadmap & Final delivery](https://github.com/squashking/Root-Segmentation/wiki/Roadmap-&-Final-Delivery-Timeline)
 
 #### Summary of communications, client feedback, and decisions.  
 _This can be found through the following:_
