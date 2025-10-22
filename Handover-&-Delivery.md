@@ -186,34 +186,27 @@ _The following details the overview of the Root Phenotyping Toolbox (RPT) setup 
 
 ## 4. Project Risks
 - **Technical Risks:** Environment mismatch, GPU dependency.  
-- **Data Quality Risks:** Inconsistent labeling, soil noise interference.  
+- **Data Quality Risks:** Inconsistent labelling, soil noise interference.  
 - **Continuity Risks:** Knowledge transfer gaps, incomplete documentation.  
 
 **Mitigation Recommendations:**  
 Document setup steps, maintain dataset versioning, and validate model checkpoints regularly.
 
+Complete list of risks can be found in our risk register here: [Risk Register](https://github.com/squashking/Root-Segmentation/wiki/Risk-Register)
+
 ---
 
 ## 5. Project Backlog
-- Remaining development tasks (e.g., retraining, hyperparameter tuning).  
-- Planned improvements or experiments not yet completed.  
-- Known issues and bugs tracked during testing.  
-- Future opportunities (e.g., integration with phenotyping pipelines).
+- 
 
 ---
 
 ## 6. Project Advice
-- Maintain data quality and reproducibility with clear version control.  
-- Use consistent preprocessing pipelines for all datasets.  
-- Scale model training with GPU or cloud-based resources.  
-- Consider publishing findings or open-sourcing components for community validation.  
-- Suggested next steps: further model comparison, dataset expansion, and deployment.
+- 
 
 ---
 
-## 7. Appendices (Optional)
-- Dataset descriptions and file structure.  
-- Summary of code modifications to original research papers.  
-- References to papers used and model performance summaries.
+## 7. Appendices
+- Shi J, Xie S, Li W, Wang X, Wang J, Chen Y, Chang Y, Lou Q, Yang W. RPT: An integrated root phenotyping toolbox for segmenting and quantifying root system architecture. Plant Biotechnol J. 2025 Jun;23(6):2095-2109. doi: 10.1111/pbi.70040. Epub 2025 Mar 12. PMID: 40074292; PMCID: PMC12120892.
 
 ---
