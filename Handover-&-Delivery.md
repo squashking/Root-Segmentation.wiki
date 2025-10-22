@@ -26,7 +26,7 @@ This handover document provides all materials, insights, and guidance necessary 
 ## 3. User Guides
 
 ### 3.1 Labeling Tools
-#### SegMATE
+#### 3.1.1 SegMATE
 _Overview, labeling workflow, and important notes._
 
 1. **Drawing a Box**
@@ -51,7 +51,7 @@ _Overview, labeling workflow, and important notes._
 - Always **export both the prompts and the mask** when you finish.  
   - The prompt file is essential if you want to modify the segmentation later.  
 
-#### Photoshop
+#### 3.1.2 Photoshop
 _Binary mask creation, layer management, and consistency tips._
 
 1. Open the raw image with Photoshop
@@ -66,7 +66,7 @@ _Binary mask creation, layer management, and consistency tips._
 - Alt + Scroll wheel to zoom in or out
 - Ctrl + C to undo and Ctrl + Shift + C to redo
 
-#### Songshen Method
+#### 3.1.3 Songshen Method
 _Description of our preprocessing and labelling pipeline._
 
 **Step 1: Image Preprocessing**
@@ -114,7 +114,7 @@ For similar adjustments without PS: <https://www.photopea.com/>
 - **Image → Adjustments → Invert**
 - **Image → Adjustments → Threshold**
 
-#### Manual Drawing Tools
+#### 3.1.4 Manual Drawing Tools
 _Based on the result from **Songshen Method, Step 2**, the mask is further refined as follows_
 
 **Drawing using Photoshop and Huashijie Pro on Pad**
@@ -140,7 +140,7 @@ Now the white mask becomes a colored mask (e.g., blue) for easier refinement.
 - Open the final binary mask in **SegMATE** to verify that all roots are detected and no unwanted regions are included.
 - If unwanted strokes are present, open the mask in Photoshop, set the pen color to black, and draw over the unwanted areas to remove them.
 
-#### GIMP
+#### 3.1.5 GIMP
 _Here is steps of using Gimp to visualize your segmentation results (segmentation quality check), Very Very simple, detailed steps:_
  
 1. File → Open original RGB image
