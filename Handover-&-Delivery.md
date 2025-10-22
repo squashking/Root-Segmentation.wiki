@@ -1,34 +1,59 @@
-This page will provide the handover materials for this project.
+## 1. Purpose
+This handover document provides all materials, insights, and guidance necessary for clients and incoming teams to continue development, testing, and application of the *In Situ Root Image Segmentation* project.
 
-# Methodology
+---
 
-## User guide for labeling tools
+## 2. Handover Package Contents
 
-### SegMATE
+### 2.1 Client Notes
+- Overview of project objectives, scope, and key milestones achieved.  
+- Summary of communications, client feedback, and major decisions.  
+- Links to datasets, trained models, and documentation repositories.
 
-#### 1. Drawing a Box
+### 2.2 Key Information for New Team Members
+- Summary of current progress and remaining tasks.  
+- Known technical dependencies and environment setup details.  
+- Key contacts and roles (e.g., client liaison, lead researcher, technical advisor).  
+- Access instructions for repositories, servers, and cloud resources.
+
+### 2.3 Project SECRETS
+- Secure credentials, API keys, or environment variables required for operation.  
+- Storage locations for sensitive or restricted data.  
+- Versioning notes and configuration details for reproducibility.
+
+---
+
+## 3. User Guides
+
+### 3.1 Labeling Tools
+#### SegMATE
+_Overview, labeling workflow, and important notes._
+
+1. **Drawing a Box**
 - Hold **Ctrl**  
 - Drag the mouse and release  
 - *(Optional)* Hold **Shift** to add multiple boxes  
 
-#### 2. Clicking a Point
+2. **Clicking a Point**
 - Hold **Ctrl**  
 - Left-click for **positive points**  
 - Right-click for **negative points**  
 - *(Optional)* Hold **Shift** to add multiple points  
 
-#### 3. Drawing Multiple Boxes in a Region of Interest Automatically
+3. **Drawing Multiple Boxes in a Region of Interest Automatically**
 - Hold **Alt**  
 - Drag the mouse to draw a loop enclosing the region of interest  
 - Release the mouse  
 
-#### 4. Important Notes
+4. **Important Notes**
 - Always switch on **“split” mode** for root segmentation.  
   - To check if you are in split mode, press **Ctrl + Space** (this also toggles the prompt type between *point* and *box*).  
 - Always **export both the prompts and the mask** when you finish.  
   - The prompt file is essential if you want to modify the segmentation later.  
 
-### Photoshop
+#### Photoshop
+_Binary mask creation, layer management, and consistency tips._
+
 1. Open the raw image with Photoshop
 2. Create a new layer and focus on it (avoiding drawing on the raw image layer)
 3. Fill the new layer with pure black (rgb(0,0,0))
@@ -36,14 +61,15 @@ This page will provide the handover materials for this project.
 5. Use the Pencil tool to draw the roots with pure white (rgb(255,255,255))
 6. Export the new layer in PNG format
 
-#### Useful shortcuts
+**Useful shortcuts**
 - Ctrl + Scroll wheel to scroll horizontally
 - Alt + Scroll wheel to zoom in or out
 - Ctrl + C to undo and Ctrl + Shift + C to redo
 
-### Songshen Method
+#### Songshen Method
+_Description of our preprocessing and labelling pipeline._
 
-#### Step 1: Image Preprocessing
+**Step 1: Image Preprocessing**
 - Go to <https://liblib.art/sd> and sign in or sign up using WeChat.
 - Scroll down and click **ControlNet**, then upload the original image.
 - Tick **Enable**, **Perfect Pixel**, and **Allow Preview**.
@@ -54,7 +80,7 @@ This page will provide the handover materials for this project.
 - Return to **ControlNet** and save the image from **Preprocessor Preview** (flip vertically if needed).
 - If you don’t use WeChat, use <https://www.shakker.ai/sd>, which achieves the same effect.
 
-#### Step 2: Adjustments in Photoshop (PS)
+**Step 2: Adjustments in Photoshop (PS)**
 1. Open the preprocessed image in Photoshop. Press **Ctrl+J** to duplicate the layer, then hide **Layer 0** (the original).
 2. Go to **Image → Adjustments → Brightness/Contrast**, set **Contrast = 100**.
 3. Open the **Channels** panel. Identify the channel with best contrast (e.g., **Green**), right-click it, and **Duplicate Channel**.
@@ -71,14 +97,14 @@ This page will provide the handover materials for this project.
 10. Compare with the original in another layer; tweak via **History** if needed.
 11. Save as **PNG (no compression)**.
 
-#### Step 3: Noise Filtering in Colab
+**Step 3: Noise Filtering in Colab**
 - Copy code from **noiseRemover.ipynb** (GitHub) into **Google Colab**.
 - Upload the PNG from the previous step.
 - Update the filename in code and set `min_area ≈ 125`.
 - Run to remove noise while preserving details.
 - Save the output as **root_mask_filtered.png**; optionally do a final clean-up in Photoshop.
 
-#### Updated Step 2: Updated Adjustments in Photoshop (PS) (Photopea)
+**Step 4: Updated Adjustments in Photoshop (PS) (Photopea)**
 For similar adjustments without PS: <https://www.photopea.com/>
 - **Select → Focus Area**
 - **Image → Adjustments → Desaturate**
@@ -88,17 +114,18 @@ For similar adjustments without PS: <https://www.photopea.com/>
 - **Image → Adjustments → Invert**
 - **Image → Adjustments → Threshold**
 
-### Manual Drawing Tools
-#### Drawing using Photoshop and Huashijie Pro on Pad
-Based on the result from **Songshen Method, Step 2**, the mask is further refined as follows:
+#### Manual Drawing Tools
+_Based on the result from **Songshen Method, Step 2**, the mask is further refined as follows_
 
-**Step 1: Create a distinguishable color difference between the roots and the mask**
+**Drawing using Photoshop and Huashijie Pro on Pad**
+
+**Step 1: Create a distinguishable colour difference between the roots and the mask**
 - Open the original image and the mask in the same document.
 - Place the original image on the lower layer and the mask on the upper layer.
 - Select the mask layer.
 - Go to **Menu → Select → Color Range**. Use the Eyedropper tool to click the white area and adjust **Fuzziness** until the white area is fully selected.
 - Confirm to get a marching ants selection (the white area is selected).
-- Create a new layer and fill it with red or blue (**Shift+F5 → Use: Foreground Color**).
+- Create a new layer and fill it with red or blue (**Shift+F5 → Use: Foreground Colour**).
 - Deselect the selection (**Ctrl+D**).
 
 Now the white mask becomes a colored mask (e.g., blue) for easier refinement.
@@ -113,9 +140,8 @@ Now the white mask becomes a colored mask (e.g., blue) for easier refinement.
 - Open the final binary mask in **SegMATE** to verify that all roots are detected and no unwanted regions are included.
 - If unwanted strokes are present, open the mask in Photoshop, set the pen color to black, and draw over the unwanted areas to remove them.
 
-### GIMP
-
-Here is steps of using Gimp to visualize your segmentation results (segmentation quality check), Very Very simple, detailed steps:
+#### GIMP
+_Here is steps of using Gimp to visualize your segmentation results (segmentation quality check), Very Very simple, detailed steps:_
  
 1. File → Open original RGB image
 2. File → "Open as layers" and select the binary mask image
@@ -127,9 +153,10 @@ Here is steps of using Gimp to visualize your segmentation results (segmentation
 8. Click “Select (menu)” → None, now you should see the original RGB image with the roots enhanced in foreground color
 
 
-## User guide for our trained models: RPT
+### 3.2 Model User Guide (RPT)
+_The following details the overview of the Root Phenotyping Toolbox (RPT) setup and configuration. It will detail the Model structure and dependencies (UNet + CBAM + subpixel convolution), and provide instructions to train, test, and evaluate the model.  _
 
-### Preparing the Dataset
+#### Preparing the Dataset
 - Place the **original images** and **masks** into the two designated folders (they must match as shown in the reference example).  
 - Ensure that the **image filenames** and **mask filenames** are the same.  
 <img width="381" height="156" alt="image" src="https://github.com/user-attachments/assets/fdbe6216-afe1-4fbd-8aa2-1454ebb1ca94" />
@@ -138,30 +165,55 @@ Here is steps of using Gimp to visualize your segmentation results (segmentation
   - If all data formats are correct, you will see a confirmation message.
 <img width="865" height="344" alt="image" src="https://github.com/user-attachments/assets/424f9a35-0c0f-4fa3-8d97-9a1529edcfd5" />
 
-
-### Training
+#### Training
 - Open the **GUI** and switch to the **training interface**.  
 - Note: Only **GPU training** is supported.  
 - Choose appropriate parameters.  
 - Start training.
 <img width="865" height="513" alt="image" src="https://github.com/user-attachments/assets/50bd7d92-3be8-4918-b5fe-fa277bdd7b2a" />
   
-
-### Output
+#### Output
 - The training produces a file in **`.pdparams` format**.  
 - This output file can be used directly for **prediction**.
 <img width="967" height="2296" alt="image" src="https://github.com/user-attachments/assets/f471cb3d-0588-4e73-af9b-b1e8ea0f0131" />
   
-
-### Result
+#### Result
 *Example result screenshot*  
 <img width="611" height="407" alt="image" src="https://github.com/user-attachments/assets/03dc77b9-ebad-471f-b012-6bf0141e3b87" />
 <img width="616" height="411" alt="image" src="https://github.com/user-attachments/assets/9aa239a7-b857-4f50-848e-64fbc5e20580" />
 
+---
 
+## 4. Project Risks
+- **Technical Risks:** Environment mismatch, GPU dependency.  
+- **Data Quality Risks:** Inconsistent labeling, soil noise interference.  
+- **Continuity Risks:** Knowledge transfer gaps, incomplete documentation.  
 
-# Notes for Students
-*(to be added)*
+**Mitigation Recommendations:**  
+Document setup steps, maintain dataset versioning, and validate model checkpoints regularly.
 
-# Notes for Client
-*(to be added)*
+---
+
+## 5. Project Backlog
+- Remaining development tasks (e.g., retraining, hyperparameter tuning).  
+- Planned improvements or experiments not yet completed.  
+- Known issues and bugs tracked during testing.  
+- Future opportunities (e.g., integration with phenotyping pipelines).
+
+---
+
+## 6. Project Advice
+- Maintain data quality and reproducibility with clear version control.  
+- Use consistent preprocessing pipelines for all datasets.  
+- Scale model training with GPU or cloud-based resources.  
+- Consider publishing findings or open-sourcing components for community validation.  
+- Suggested next steps: further model comparison, dataset expansion, and deployment.
+
+---
+
+## 7. Appendices (Optional)
+- Dataset descriptions and file structure.  
+- Summary of code modifications to original research papers.  
+- References to papers used and model performance summaries.
+
+---
