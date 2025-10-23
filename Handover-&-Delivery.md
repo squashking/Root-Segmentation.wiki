@@ -40,7 +40,29 @@ Retrain and fine-tune the RPT-based models using the extended dataset. This incl
 The final goal is to achieve a more accurate, stable, and efficient segmentation model capable of handling various root image conditions across datasets.
   
 - [Known technical dependencies and environment setup details](https://github.com/squashking/Root-Segmentation/blob/main/RPT/README.md).  
-- Key contacts and roles (e.g., client liaison, lead researcher, technical advisor).  
+- Key contacts and roles (e.g., client liaison, lead researcher, technical advisor).
+
+
+  **Client Liaison:**  
+  **David**  
+  Responsible for maintaining consistent communication with the client, organizing regular meetings, gathering feedback, and ensuring that all project deliverables align with the client’s expectations and overall goals.
+
+  **Lead Researcher:**  
+  **Yihui Sun**  
+  Leads the overall research direction, including literature review, research methodology design, and evaluation of segmentation models based on the RPT framework. Oversees experiment planning, documentation, and analysis.
+
+  **Technical Lead / Machine Learning Engineer:**  
+  **Songshen Xie**  
+  Responsible for implementing and optimizing the model architecture, training pipelines, and evaluation metrics using PyTorch. Handles debugging, code integration, and overall system performance enhancement.
+
+  **Data Annotation Coordinators:**  
+  **Grace**, **Yang Li**, **Yangyi Li**, **Cimeng Chen**  
+  Manage the dataset labeling workflow and quality control. Coordinate the use of SegMATE and Photoshop to create high-quality binary masks and maintain consistency across datasets from multiple sources.
+
+  **Technical Advisor:**  
+  **Zhizhao Sun**  
+  Provides technical guidance on model development, evaluation, and interpretation. Offers expert feedback on experiment design, system architecture, and research direction.
+  
 - Access instructions for repositories, servers, and cloud resources.
 
 ### 2.3 Project SECRETS
