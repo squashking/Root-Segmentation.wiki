@@ -316,7 +316,7 @@ Iterate lightly—**small changes** can have large effects.
 
 
 ### 3.2 Model User Guide (RPT)
-_The following details the overview of the Root Phenotyping Toolbox (RPT) setup and configuration. It will detail the Model structure and dependencies (UNet + CBAM + subpixel convolution), and provide instructions to train, test, and evaluate the model.  _
+_The following details the overview of the Root Phenotyping Toolbox (RPT) setup and configuration. It will detail the Model structure and dependencies (UNet + CBAM + subpixel convolution), and provide instructions to train, test, and evaluate the model._
 
 #### 3.2.1 Preparing the Dataset
 - Place the **original images** and **masks** into the two designated folders (they must match as shown in the reference example).  
@@ -369,6 +369,13 @@ Complete list of risks can be found in our risk register here: [Risk Register](h
 ## 6. Project Advice
 - 
 
+### 6.1 Labelling tool choice
+
+During our Sprint 5 work, we experimented with several approaches to labelling in-situ root images and identified three practical methods. The first is **manual labelling in Photoshop or similar software**, which delivers the highest accuracy and full control over fine-root details but is the most time-consuming. The second is an **integrated semi-automatic workflow** that combines ControlNet preprocessing for line-art extraction, Colab-based noise reduction, and manual refinement on tablets or in Photoshop, followed by temporary coloured-mask comparison and final verification in SegMATE or GIMP. This approach proved to be the most balanced in terms of efficiency and precision, though it can still generate minor noise artefacts on low-quality images. The third is the **SegMATE tool** developed by our client, which enables rapid interactive labelling but was less robust for dense or complex root systems during testing. However, once our trained models are integrated into SegMATE, SegMATE’s performance and generalisability are expected to improve significantly. We recommend evaluating these three options and choosing the workflow that best matches your dataset quality, available computing resources, and required accuracy.
+
+### 6.2 Stakeholder Engagement
+
+Our clients from APPN have been really helpful and supportive. They do have high expectations for the TechLauncher team, but they also understand the challenges we face as students. If you run into any problems or have questions, just reach out to them directly. They’re friendly, approachable, and always willing to help where they can.
 ---
 
 ## 7. Appendices
