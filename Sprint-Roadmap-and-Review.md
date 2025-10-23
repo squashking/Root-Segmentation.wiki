@@ -70,7 +70,68 @@ _Further Research Group (Songshen)_
 * Better hardware, would be helpful for ANU to help-out.
 
 # Sprint 5 Plan
+## Weekly tasks
 
+### Week 4
+- Continue image labelling using **SegMATE**, **Photoshop**, and **manual drawing tools**  
+- Explore alternative auto-labelling tools (YOLO, RootPainter, iPad apps)  
+- Meet client to review labelling progress and tool usability  
+- Evaluate labelling accuracy and time efficiency across methods  
+
+### Week 5
+- Continue dataset labelling (focus on Rhizobox dataset)  
+- Begin **noise reduction** and **cropping** of labelled images  
+- Test SegMATE’s new version (updated mid-sprint) and compare results  
+- Collaborate with Songshen to test his new labelling workflow  
+- Prepare for model training in next sprint  
+
+### Week 6
+- Finalise labelled dataset (~100 images total)  
+- Refine masks for quality and consistency  
+- Document labelling workflow steps for handover  
+- Prepare slides for Sprint 5 Review presentation  
+
+## Project Execution & Quality
+
+### Image Labelling Progress
+**Team contribution:** Entire team participated in manual and semi-automatic labelling.  
+**Output:** Around 100 images labelled and cleaned.  
+**Tools used:**
+- **SegMATE** – primary labelling tool (later version improved usability)  
+- **Photoshop** – manual refinement and clean-up of masks  
+- **RootPainter / YOLO / iPad drawing apps** – tested but not adopted for main workflow  
+- **Songshen’s workflow** – custom pipeline that improved mask quality and consistency  
+
+**Process Overview:**
+1. Label images using SegMATE.  
+2. Export and refine masks in Photoshop.  
+3. Apply noise reduction and cropping for uniformity.  
+4. Compare results with other tools for verification.  
+
+### What went wrong / blockers
+1. Early SegMATE version inaccurate for complex roots.  
+2. Auto-labelling tools produced poor masks.  
+3. Manual Photoshop labelling was time-consuming.  
+4. Updated SegMATE version improved accuracy but didn’t fix all issues.  
+5. GPU hardware constraints limited model testing this sprint.
+
+### Improvements implemented
+- Integrated Songshen’s improved workflow for mask refinement.  
+- Established clearer file-naming and version control for labelled data.  
+- Prepared data structure compatible with RPT training input format.  
+
+## Sprint 5 Retrospective
+**What went well**
+* Strong adaptability and teamwork when facing tool limitations.  
+* Improved consistency and quality of labelled images.  
+* Songshen’s workflow enhanced accuracy and efficiency.  
+* Good communication and collaboration with clients and within team.  
+
+**What can be improved**
+* Reduce dependency on client-side tools by developing internal alternatives.  
+* Improve risk management for tool compatibility and GPU access.  
+* Define clearer acceptance criteria for “label quality” to save refinement time.  
+* Enhance data-backup and progress-tracking process.
 # Sprint 6 Plan
 
 ## Week 7
