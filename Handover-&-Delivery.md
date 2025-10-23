@@ -376,6 +376,7 @@ During our Sprint 5 work, we experimented with several approaches to labelling i
 ### 6.2 Stakeholder Engagement
 
 Our clients from APPN have been really helpful and supportive. They do have high expectations for the TechLauncher team, but they also understand the challenges we face as students. If you run into any problems or have questions, just reach out to them directly. They’re friendly, approachable, and always willing to help where they can.
+
 ---
 
 ## 7. Appendices
