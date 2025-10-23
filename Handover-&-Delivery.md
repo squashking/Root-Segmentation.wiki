@@ -26,10 +26,10 @@ _This can be found through the following:_
 #### Summary of current progress and remaining tasks.
 
   **Current Progress:**
-  We have successfully completed the new dataset labeling phase, ensuring higher-quality and more diverse    annotations to   improve model robustness. Based on the RPT (Root Phenotyping Toolbox) model, we have trained two versions of our root segmentation model, each designed to capture different structural and visual characteristics from the dataset. Preliminary evaluations show that both models perform well on the newly labeled samples, indicating a solid foundation for further improvement.
+  We have successfully completed all tasks for the project including the new dataset labeling phase, ensuring higher-quality and more diverse    annotations to   improve model robustness. Based on the RPT (Root Phenotyping Toolbox) model, we have trained two versions of our root segmentation model, each designed to capture different structural and visual characteristics from the dataset. Preliminary evaluations show that both models perform well on the newly labeled samples, indicating a solid foundation for further improvement in future projects.
 
-  **Remaining Tasks:**
-Our next steps will focus on two main areas:
+  **Future Project Tasks:**
+Our next steps can focus on two main areas:
   1. Expanding the Dataset:
 Continue labeling additional images to increase dataset size and diversity. This will help the model generalize better to unseen samples and reduce overfitting.
 
@@ -361,8 +361,8 @@ Complete list of risks can be found in our risk register here: [Risk Register](h
 ---
 
 ## 5. Project Backlog
-- 
-
+- All completed. 
+Working on the Sprint Grade Case now which is due on 2nd Nov.
 ---
 
 ## 6. Project Advice
