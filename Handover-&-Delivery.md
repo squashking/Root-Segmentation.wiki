@@ -10,7 +10,7 @@ This handover document provides all materials, insights, and guidance necessary 
 This semester, we worked on delivering 2 trained ONNX models based on the RPT Toolbox. As part of this process, we undertook Manual labelling of over 100+ images using various methods and provided the labelled images as a deliverable item. Additionally, we developed several manual labelling methods and also have provided documentation for all steps of the project, including how to train the models.
 
 * Our final report can be found here: [Final Report](https://drive.google.com/file/d/1kS1rZbWruHAGt-8QDbwBgxXZd-ElVogf/view?usp=drive_link)
-* A full list of deliverables and milestones achieved can be found here: [Roadmap & Final delivery](https://github.com/squashking/Root-Segmentation/wiki/Handover-&-Delivery)
+* A full list of deliverables and milestones achieved can be found here: [Sprint Roadmap](https://github.com/squashking/Root-Segmentation/wiki/Sprint-Roadmap-and-Review)
 
 #### Summary of communications, client feedback, and decisions.  
 _This can be found through the following:_
