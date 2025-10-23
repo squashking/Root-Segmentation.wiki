@@ -367,7 +367,6 @@ Complete list of risks can be found in our risk register here: [Risk Register](h
 ---
 
 ## 6. Project Advice
-- 
 
 ### 6.1 Labelling tool choice
 
