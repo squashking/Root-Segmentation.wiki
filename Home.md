@@ -20,7 +20,7 @@ OUR PRODUCT adapts and validates proven research methods specifically to in situ
 
 | Team member | Github | Role |
 | ----------- | ------ | ---- |
-| Cimeng |  | Researcher, Developer |
+| Cimeng | SimonCCMs | Researcher, Developer |
 | David | davidflocondezo | Project Manager, Spokesperson |
 | Grace |  | Researcher, Developer, Spokesperson |
 | Songshen |  | Researcher, Developer |
