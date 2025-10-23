@@ -12,18 +12,18 @@ This semester, we worked on delivering 2 trained ONNX models based on the RPT To
 * Our final report can be found here: [Final Report](https://drive.google.com/file/d/1kS1rZbWruHAGt-8QDbwBgxXZd-ElVogf/view?usp=drive_link)
 * A full list of deliverables and milestones achieved can be found here: [Sprint Roadmap](https://github.com/squashking/Root-Segmentation/wiki/Sprint-Roadmap-and-Review)
 
-#### Summary of communications, client feedback, and decisions.  
+#### 2.1.1 Summary of communications, client feedback, and decisions.  
 _This can be found through the following:_
 * [Meeting Minutes](https://github.com/squashking/Root-Segmentation/wiki/Meeting-Minutes)
 * [Feedback Register](https://github.com/squashking/Root-Segmentation/wiki/Feedback-Register)
 
-#### Links to datasets, trained models, and documentation repositories.
+#### 2.1.2 Links to datasets, trained models, and documentation repositories.
 * [Dataset #1 + labelled images](https://drive.google.com/drive/folders/1guGYkHtim8e8x2MDuBWJA2HlGukNhqCD?usp=sharing)
 * [Dataset #2 + labelled images](https://anu365.sharepoint.com/:f:/s/APPF/El3HkWgX5H9NvSQSVA-rL5QBJK737LMPp3iLLoIzutW3_Q?e=QMkUu1)
 * Trained models can be found in this repository
 
 ### 2.2 Key Information for New Team Members
-#### Summary of current progress and remaining tasks.
+#### 2.2.1 Summary of current progress and remaining tasks.
 
   **Current Progress:**
   We have successfully completed all tasks for the project including the new dataset labeling phase, ensuring higher-quality and more diverse    annotations to   improve model robustness. Based on the RPT (Root Phenotyping Toolbox) model, we have trained two versions of our root segmentation model, each designed to capture different structural and visual characteristics from the dataset. Preliminary evaluations show that both models perform well on the newly labeled samples, indicating a solid foundation for further improvement in future projects.
@@ -39,10 +39,10 @@ Retrain and fine-tune the RPT-based models using the extended dataset. This incl
   **Goal:**
 The final goal is to achieve a more accurate, stable, and efficient segmentation model capable of handling various root image conditions across datasets.
   
-#### Known technical dependencies and environment setup details
+#### 2.2.2 Known technical dependencies and environment setup details
 Details can be found here: [Environment details](https://github.com/squashking/Root-Segmentation/blob/main/RPT/README.md). 
  
-#### Key contacts and roles (e.g., client liaison, lead researcher, technical advisor).
+#### 2.2.3 Key contacts and roles (e.g., client liaison, lead researcher, technical advisor).
 
   **Project Manager / Client Liaison:**  
   **David**  
