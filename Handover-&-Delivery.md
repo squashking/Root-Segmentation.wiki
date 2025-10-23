@@ -349,34 +349,28 @@ After completing model training in PaddlePaddle, the RPT (Root Phenotyping Toolb
 
 ##### Exporter and Format
 
-The conversion was carried out using the official Paddle2ONNX tool via terminal commands.
-
-The original model checkpoints were stored in the .pdparams format, which was then converted to .onnx for cross-platform compatibility.
+* The conversion was carried out using the official Paddle2ONNX tool via terminal commands.
+* The original model checkpoints were stored in the .pdparams format, which was then converted to .onnx for cross-platform compatibility.
 
 ##### Code Implementation
 
-The first functional export script was credited to Yihui, after which the code was simplified to improve readability and maintainability.
+* The first functional export script was credited to Yihui, after which the code was simplified to improve readability and maintainability.
 
 ##### Strict Input Parity Requirement
 
-For successful inference, the preprocessing pipeline (resize, crop, data type, channel order, and normalization) had to exactly match that used during RPT prediction.
-
-Any mismatch silently degraded accuracy, highlighting the need for consistent preprocessing between training and inference.
+* For successful inference, the preprocessing pipeline (resize, crop, data type, channel order, and normalization) had to exactly match that used during RPT prediction.
+* Any mismatch silently degraded accuracy, highlighting the need for consistent preprocessing between training and inference.
 
 ##### Conversion Challenges and Fixes
 
-A Paddle uniform-random operator—used only during training—initially caused conversion errors.
-
-Removing such stochastic, training-only operations resolved the issue.
-
-This step followed best practices outlined in the Paddle2ONNX documentation.
+* A Paddle uniform-random operator—used only during training—initially caused conversion errors.
+* Removing such stochastic, training-only operations resolved the issue.
+* This step followed best practices outlined in the Paddle2ONNX documentation.
 
 ##### Deployment Note
 
-The ONNX model enables faster and more flexible inference in different environments (e.g., PyTorch, TensorRT, ONNXRuntime).
-
-Ensuring complete replication of input preprocessing and network structure is essential for preserving segmentation performance.
-
+* The ONNX model enables faster and more flexible inference in different environments (e.g., PyTorch, TensorRT, ONNXRuntime).
+* Ensuring complete replication of input preprocessing and network structure is essential for preserving segmentation performance.
 
 ---
 
