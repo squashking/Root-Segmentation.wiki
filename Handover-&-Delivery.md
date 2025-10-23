@@ -283,6 +283,7 @@ _Aim: restore missed fine roots and remove residual artifacts, with high precisi
 `masks_final/IMG_0001_mask.png` (white roots on black background).
 
 **Step 5: Final Quality Assurance (SegMATE / GIMP)**
+
 **SegMATE check**
 - Load `masks_final/IMG_0001_mask.png` with the original image.
 - Verify full root coverage and absence of spurious regions.
@@ -297,11 +298,8 @@ _Aim: restore missed fine roots and remove residual artifacts, with high precisi
 6. Save overlay to `overlays/IMG_0001_overlay.png` for records.
 
 **Step 6: Packaging & Handover**
-- **Binary masks**: `masks_final/*.png` (8-bit, white roots, black background).
-- **Overlays**: `overlays/*.png` (for reviewers/users to quickly assess quality).
-- **Prompts (optional)**: `prompts/*.json` from SegMATE to allow iterative edits.
-- **README** in the dataset folder:
-- Tool versions (SegMATE build, PS/Photopea date), key thresholds, `min_area`, and any deviations.
+- **Binary masks**: `IMG_0001_mask.png` (8-bit, white roots, black background).
+- **Prompts (optional)**: `IMG_0001_prompts/*.json` from SegMATE to allow iterative edits.
 
 **Quick Tips & Pitfalls**
 - Always keep a **non-destructive workflow** (work on duplicates, keep originals).
