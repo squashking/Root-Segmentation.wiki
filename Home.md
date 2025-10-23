@@ -13,8 +13,8 @@ OUR PRODUCT adapts and validates proven research methods specifically to in situ
 
 | Client | Role |
 | ----------- | ---- |
-| Tao Hu |  |
-| Ming-Dao Chia |  |
+| Tao Hu | Product Owner |
+| Ming-Dao Chia | Stakeholder |
 
 # Project Team
 
