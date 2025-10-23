@@ -63,6 +63,11 @@ Details can be found here: [Environment details](https://github.com/squashking/R
   **Technical developer:**  
   **Zhizhao Sun**  
   Worked on some labelling and development/training of the model.
+
+  **Spokespersons:**
+  **Grace** and **David**  
+  Serve as the official spokespersons for the project. They are responsible for presenting project progress during meetings, communicating key updates to the client and tutor, and representing the team in formal reviews or presentations.  
+  Their duties include summarizing development outcomes, coordinating feedback from stakeholders, and ensuring that all external communications accurately reflect the team’s work and goals.
   
 ### 2.3 Project SECRETS
 - Secure credentials, API keys, or environment variables required for operation.  
