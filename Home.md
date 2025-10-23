@@ -23,7 +23,7 @@ OUR PRODUCT adapts and validates proven research methods specifically to in situ
 | Cimeng | SimonCCMs | Researcher, Developer |
 | David | davidflocondezo | Project Manager, Spokesperson |
 | Grace |  | Researcher, Developer, Spokesperson |
-| Songshen |  | Researcher, Developer |
+| Songshen | Songshen1996 | Researcher, Developer |
 | Yang |  | Researcher, Developer |
 | YangYi |  | Researcher, Developer |
 | Yihui |  | Researcher, Developer |
