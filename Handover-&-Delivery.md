@@ -211,13 +211,14 @@ _This end-to-end method combines ControlNet preprocessing → code-based noise r
 - Final binary mask(s) (white = root, black = background), PNG format
 - (Optional) Prompt files from SegMATE for later edits
 
-##### Step 0: Project Setup & Conventions
+**Step 0: Project Setup & Conventions**
 - **Folder layout**  
 - **Naming**: keep base names consistent, e.g., `IMG_0001.jpg → IMG_0001_mask.png`.
 - **Bit depth**: keep masks as 8-bit PNG.
 - **Colour space**: sRGB for images; binary masks strictly 0 or 255.
 
-##### Step 1: ControlNet Preprocessing (Lineart extraction)
+**Step 1: ControlNet Preprocessing (Lineart extraction)**
+
 _Option A (WeChat users):_ <https://liblib.art/sd> → **ControlNet**
 1. Tick **Enable**, **Perfect Pixel**, **Allow Preview**.
 2. **Control Type**: **Lineart**.
@@ -229,7 +230,8 @@ _Option B (No WeChat):_ <https://www.shakker.ai/sd> with equivalent ControlNet s
 
 **Result**: a high-contrast “lineart-like” image (`masks_raw/IMG_0001_lineart.png`) to boost root–soil separability.
 
-##### Step 2: Photoshop (or Photopea) Contrast Shaping → Initial Binary
+**Step 2: Photoshop (or Photopea) Contrast Shaping → Initial Binary**
+
 _Aim: push roots toward white, background toward black, without losing fine details._
 
 In **Photoshop**:
@@ -248,7 +250,8 @@ In **Photoshop**:
 _In **Photopea** (browser alternative):_
 - Use: **Select → Focus Area**, **Desaturate**, **Smart Sharpen** (Amount 250, Radius 3), **Brightness/Contrast**, **Levels**, **Invert**, **Threshold**.
 
-##### Step 3: Code-Based Noise Reduction (Colab)
+**Step 3: Code-Based Noise Reduction (Colab)**
+
 _Use your `noiseRemover.ipynb` to remove small speckles while preserving fine roots._
 
 1. Upload `masks_raw/IMG_0001_thresh.png`.
@@ -258,7 +261,8 @@ _Use your `noiseRemover.ipynb` to remove small speckles while preserving fine ro
 
 > Tip: If thin roots get eroded, lower `min_area` slightly; if noise persists, increase it gradually.
 
-##### Step 4: Manual Refinement (Tablet/PS)
+**Step 4: Manual Refinement (Tablet/PS)**
+
 _Aim: restore missed fine roots and remove residual artifacts, with high precision._
 
 **Make the mask easy to see while editing:**
@@ -278,7 +282,7 @@ _Aim: restore missed fine roots and remove residual artifacts, with high precisi
 - Use your `convert_colored_mask_to_binary.ipynb` (or simple PS threshold) to produce  
 `masks_final/IMG_0001_mask.png` (white roots on black background).
 
-##### Step 5: Final Quality Assurance (SegMATE / GIMP)
+**Step 5: Final Quality Assurance (SegMATE / GIMP)**
 **SegMATE check**
 - Load `masks_final/IMG_0001_mask.png` with the original image.
 - Verify full root coverage and absence of spurious regions.
@@ -292,14 +296,14 @@ _Aim: restore missed fine roots and remove residual artifacts, with high precisi
 5. Remove the old mask layer; **Select → None**.
 6. Save overlay to `overlays/IMG_0001_overlay.png` for records.
 
-##### Step 6: Packaging & Handover
+**Step 6: Packaging & Handover**
 - **Binary masks**: `masks_final/*.png` (8-bit, white roots, black background).
 - **Overlays**: `overlays/*.png` (for reviewers/users to quickly assess quality).
 - **Prompts (optional)**: `prompts/*.json` from SegMATE to allow iterative edits.
 - **README** in the dataset folder:
 - Tool versions (SegMATE build, PS/Photopea date), key thresholds, `min_area`, and any deviations.
 
-##### Quick Tips & Pitfalls
+**Quick Tips & Pitfalls**
 - Always keep a **non-destructive workflow** (work on duplicates, keep originals).
 - Verify resolution **before** saving final masks to avoid training-time mismatches.
 - If ControlNet output is flipped, **fix orientation immediately** to avoid later confusion.
@@ -307,12 +311,10 @@ _Aim: restore missed fine roots and remove residual artifacts, with high precisi
 Iterate lightly—**small changes** can have large effects.
 - Keep an **example gallery** (3–5 overlays) to calibrate team acceptance criteria.
 
-##### Keyboard Shortcuts (PS)
+**Keyboard Shortcuts (PS)**
 - **Ctrl + Scroll** = horizontal scroll  
 - **Alt + Scroll** = zoom in/out  
 - **Ctrl + Z / Ctrl + Shift + Z** = undo/redo
-
-
 
 ### 3.2 Model User Guide (RPT)
 _The following details the overview of the Root Phenotyping Toolbox (RPT) setup and configuration. It will detail the Model structure and dependencies (UNet + CBAM + subpixel convolution), and provide instructions to train, test, and evaluate the model._
@@ -347,27 +349,27 @@ _The following details the overview of the Root Phenotyping Toolbox (RPT) setup 
 
 After completing model training in PaddlePaddle, the RPT (Root Phenotyping Toolbox) models were exported into the ONNX (Open Neural Network Exchange) format to enable general-purpose deployment across frameworks.
 
-##### Exporter and Format
+**Exporter and Format**
 
 * The conversion was carried out using the official Paddle2ONNX tool via terminal commands.
 * The original model checkpoints were stored in the .pdparams format, which was then converted to .onnx for cross-platform compatibility.
 
-##### Code Implementation
+**Code Implementation**
 
 * The first functional export script was credited to Yihui, after which the code was simplified to improve readability and maintainability.
 
-##### Strict Input Parity Requirement
+**Strict Input Parity Requirement**
 
 * For successful inference, the preprocessing pipeline (resize, crop, data type, channel order, and normalization) had to exactly match that used during RPT prediction.
 * Any mismatch silently degraded accuracy, highlighting the need for consistent preprocessing between training and inference.
 
-##### Conversion Challenges and Fixes
+**Conversion Challenges and Fixes**
 
 * A Paddle uniform-random operator—used only during training—initially caused conversion errors.
 * Removing such stochastic, training-only operations resolved the issue.
 * This step followed best practices outlined in the Paddle2ONNX documentation.
 
-##### Deployment Note
+**Deployment Note**
 
 * The ONNX model enables faster and more flexible inference in different environments (e.g., PyTorch, TensorRT, ONNXRuntime).
 * Ensuring complete replication of input preprocessing and network structure is essential for preserving segmentation performance.
