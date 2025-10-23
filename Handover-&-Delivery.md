@@ -201,6 +201,119 @@ _Here is steps of using Gimp to visualize your segmentation results (segmentatio
 7. Remove the mask layer below
 8. Click “Select (menu)” → None, now you should see the original RGB image with the roots enhanced in foreground color
 
+#### 3.1.6 Unified Labeling Workflow (General Method)
+
+_This end-to-end method combines ControlNet preprocessing → code-based noise reduction → tablet/PS manual touch-up → temporary coloured-mask comparison → SegMATE/GIMP final QA. It is robust for dense/complex in-situ root images._
+
+**Inputs**
+- Original RGB image(s)
+
+**Outputs**
+- Final binary mask(s) (white = root, black = background), PNG format
+- (Optional) Prompt files from SegMATE for later edits
+
+##### Step 0: Project Setup & Conventions
+- **Folder layout**  
+- **Naming**: keep base names consistent, e.g., `IMG_0001.jpg → IMG_0001_mask.png`.
+- **Bit depth**: keep masks as 8-bit PNG.
+- **Colour space**: sRGB for images; binary masks strictly 0 or 255.
+
+##### Step 1: ControlNet Preprocessing (Lineart extraction)
+_Option A (WeChat users):_ <https://liblib.art/sd> → **ControlNet**
+1. Tick **Enable**, **Perfect Pixel**, **Allow Preview**.
+2. **Control Type**: **Lineart**.
+3. **Preprocessor**: **Invert**.
+4. **Ending Control Step**: **1**.
+5. **Run & Preview**, then save the **Preprocessor Preview** image (flip vertically if needed).
+
+_Option B (No WeChat):_ <https://www.shakker.ai/sd> with equivalent ControlNet settings.
+
+**Result**: a high-contrast “lineart-like” image (`masks_raw/IMG_0001_lineart.png`) to boost root–soil separability.
+
+##### Step 2: Photoshop (or Photopea) Contrast Shaping → Initial Binary
+_Aim: push roots toward white, background toward black, without losing fine details._
+
+In **Photoshop**:
+1. Open the preprocessed image → **Ctrl+J** to duplicate; hide the original.
+2. **Image → Adjustments → Brightness/Contrast** → set **Contrast = 100**.
+3. **Channels**: identify the best-contrast channel (often **Green**); right-click → **Duplicate Channel**.  
+ - **Ctrl+A**, **Ctrl+C**, switch back to **Layers**, **Paste**.
+4. **Image → Adjustments → Levels** (typical starting values):
+ - **Left (black)** ≈ **55**, **Mid** ≈ **0.85**, **Right (white)** ≈ **237**
+5. **Filter → Sharpen → Smart Sharpen** (Radius ≈ **5–10**, try **7.5**).
+6. **Filter → Other → High Pass** (Radius ≈ **40–60**, try **50**).
+7. **Image → Adjustments → Invert** (roots become white).
+8. **Image → Adjustments → Threshold** (start around **162**, adjust while zoomed in).
+9. **Export** as PNG → `masks_raw/IMG_0001_thresh.png`.
+
+_In **Photopea** (browser alternative):_
+- Use: **Select → Focus Area**, **Desaturate**, **Smart Sharpen** (Amount 250, Radius 3), **Brightness/Contrast**, **Levels**, **Invert**, **Threshold**.
+
+##### Step 3: Code-Based Noise Reduction (Colab)
+_Use your `noiseRemover.ipynb` to remove small speckles while preserving fine roots._
+
+1. Upload `masks_raw/IMG_0001_thresh.png`.
+2. Set a minimum component area (start with **min_area ≈ 125**; adjust per dataset).
+3. Run the notebook to produce:
+ - `masks_filtered/IMG_0001_mask_filtered.png`
+
+> Tip: If thin roots get eroded, lower `min_area` slightly; if noise persists, increase it gradually.
+
+##### Step 4: Manual Refinement (Tablet/PS)
+_Aim: restore missed fine roots and remove residual artifacts, with high precision._
+
+**Make the mask easy to see while editing:**
+1. Open original RGB and filtered mask in one PS document.
+2. Ensure mask layer is selected:
+ - **Select → Color Range** → click white mask → adjust **Fuzziness** until all mask is selected.
+ - **Shift+F5 → Fill** selection with a strong colour (e.g., blue).
+3. Set the coloured mask layer’s **Opacity ≈ 50%** above the RGB image.
+
+**Manual touch-up (e.g., Huashijie Pro on tablet or PS Pencil):**
+- Trace **missing fine roots** with the coloured stroke.
+- Erase **false positives** (non-root strokes).
+- Keep zooming to validate thin structures.
+- When done, resize back to the **original resolution** (e.g., **3456×5184**) to prevent mismatch.
+
+**Convert coloured mask back to binary:**
+- Use your `convert_colored_mask_to_binary.ipynb` (or simple PS threshold) to produce  
+`masks_final/IMG_0001_mask.png` (white roots on black background).
+
+##### Step 5: Final Quality Assurance (SegMATE / GIMP)
+**SegMATE check**
+- Load `masks_final/IMG_0001_mask.png` with the original image.
+- Verify full root coverage and absence of spurious regions.
+- If using SegMATE prompts, **export both mask and prompts** for future edits.
+
+**GIMP overlay (quick visual QA)**
+1. File → Open original RGB.
+2. File → **Open as layers** → select final mask.
+3. **Select → By Color** on the white mask → **Edit → Fill with FG** (e.g., blue).
+4. **Copy → Paste** (new top layer); adjust transparency to semi-transparent.
+5. Remove the old mask layer; **Select → None**.
+6. Save overlay to `overlays/IMG_0001_overlay.png` for records.
+
+##### Step 6: Packaging & Handover
+- **Binary masks**: `masks_final/*.png` (8-bit, white roots, black background).
+- **Overlays**: `overlays/*.png` (for reviewers/users to quickly assess quality).
+- **Prompts (optional)**: `prompts/*.json` from SegMATE to allow iterative edits.
+- **README** in the dataset folder:
+- Tool versions (SegMATE build, PS/Photopea date), key thresholds, `min_area`, and any deviations.
+
+##### Quick Tips & Pitfalls
+- Always keep a **non-destructive workflow** (work on duplicates, keep originals).
+- Verify resolution **before** saving final masks to avoid training-time mismatches.
+- If ControlNet output is flipped, **fix orientation immediately** to avoid later confusion.
+- Thin-root preservation depends on **Levels/Threshold** tuning (_Step 2_) and **min_area** (_Step 3_).  
+Iterate lightly—**small changes** can have large effects.
+- Keep an **example gallery** (3–5 overlays) to calibrate team acceptance criteria.
+
+##### Keyboard Shortcuts (PS)
+- **Ctrl + Scroll** = horizontal scroll  
+- **Alt + Scroll** = zoom in/out  
+- **Ctrl + Z / Ctrl + Shift + Z** = undo/redo
+
+
 
 ### 3.2 Model User Guide (RPT)
 _The following details the overview of the Root Phenotyping Toolbox (RPT) setup and configuration. It will detail the Model structure and dependencies (UNet + CBAM + subpixel convolution), and provide instructions to train, test, and evaluate the model.  _
