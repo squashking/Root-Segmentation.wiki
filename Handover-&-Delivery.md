@@ -23,7 +23,7 @@ _This can be found through the following:_
 * Trained models can be found in this repository
 
 ### 2.2 Key Information for New Team Members
-- Summary of current progress and remaining tasks.
+#### Summary of current progress and remaining tasks.
 
   **Current Progress:**
   We have successfully completed the new dataset labeling phase, ensuring higher-quality and more diverse    annotations to   improve model robustness. Based on the RPT (Root Phenotyping Toolbox) model, we have trained two versions of our root segmentation model, each designed to capture different structural and visual characteristics from the dataset. Preliminary evaluations show that both models perform well on the newly labeled samples, indicating a solid foundation for further improvement.
@@ -39,9 +39,10 @@ Retrain and fine-tune the RPT-based models using the extended dataset. This incl
   **Goal:**
 The final goal is to achieve a more accurate, stable, and efficient segmentation model capable of handling various root image conditions across datasets.
   
-- [Known technical dependencies and environment setup details](https://github.com/squashking/Root-Segmentation/blob/main/RPT/README.md).  
-- Key contacts and roles (e.g., client liaison, lead researcher, technical advisor).
-
+#### Known technical dependencies and environment setup details
+Details can be found here: [Environment details](https://github.com/squashking/Root-Segmentation/blob/main/RPT/README.md). 
+ 
+#### Key contacts and roles (e.g., client liaison, lead researcher, technical advisor).
 
   **Project Manager / Client Liaison:**  
   **David**  
