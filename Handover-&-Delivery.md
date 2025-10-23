@@ -10,7 +10,7 @@ This handover document provides all materials, insights, and guidance necessary 
 This semester, we worked on delivering 2 trained ONNX models based on the RPT Toolbox. As part of this process, we undertook Manual labelling of over 100+ images using various methods and provided the labelled images as a deliverable item. Additionally, we developed several manual labelling methods and also have provided documentation for all steps of the project, including how to train the models.
 
 * Our final report can be found here: [Final Report](https://drive.google.com/file/d/1kS1rZbWruHAGt-8QDbwBgxXZd-ElVogf/view?usp=drive_link)
-* A full list of deliverables and milestones achieved can be found here: [Roadmap & Final delivery](https://github.com/squashking/Root-Segmentation/wiki/Roadmap-&-Final-Delivery-Timeline)
+* A full list of deliverables and milestones achieved can be found here: [Roadmap & Final delivery](https://github.com/squashking/Root-Segmentation/wiki/Handover-&-Delivery)
 
 #### Summary of communications, client feedback, and decisions.  
 _This can be found through the following:_
@@ -68,11 +68,6 @@ Details can be found here: [Environment details](https://github.com/squashking/R
   **Grace** and **David**  
   Serve as the official spokespersons for the project. They are responsible for presenting project progress during meetings, communicating key updates to the client and tutor, and representing the team in formal reviews or presentations.  
   Their duties include summarizing development outcomes, coordinating feedback from stakeholders, and ensuring that all external communications accurately reflect the team’s work and goals.
-  
-### 2.3 Project SECRETS
-- Secure credentials, API keys, or environment variables required for operation.  
-- Storage locations for sensitive or restricted data.  
-- Versioning notes and configuration details for reproducibility.
 
 ---
 
