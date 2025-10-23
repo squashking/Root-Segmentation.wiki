@@ -24,8 +24,7 @@ _This can be found through the following:_
 
 ### 2.2 Key Information for New Team Members
 - Summary of current progress and remaining tasks.
-
---Current Progress:
+Current Progress:
 We have successfully completed the new dataset labeling phase, ensuring higher-quality and more diverse annotations to improve model robustness. Based on the RPT (Root Phenotyping Toolbox) model, we have trained two versions of our root segmentation model, each designed to capture different structural and visual characteristics from the dataset. Preliminary evaluations show that both models perform well on the newly labeled samples, indicating a solid foundation for further improvement.
 Remaining Tasks:
 Our next steps will focus on two main areas:
