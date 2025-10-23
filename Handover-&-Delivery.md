@@ -43,9 +43,9 @@ The final goal is to achieve a more accurate, stable, and efficient segmentation
 - Key contacts and roles (e.g., client liaison, lead researcher, technical advisor).
 
 
-  **Client Liaison:**  
+  **Project Manager / Client Liaison:**  
   **David**  
-  Responsible for maintaining consistent communication with the client, organizing regular meetings, gathering feedback, and ensuring that all project deliverables align with the client’s expectations and overall goals.
+  Responsible for maintaining consistent communication with the client, organizing regular meetings, gathering feedback, and ensuring that all project deliverables align with the client’s expectations and overall goals. Managed and coordinated the delivery plan and handover.
 
   **Lead Researcher:**  
   **Yihui Sun**  
@@ -59,12 +59,10 @@ The final goal is to achieve a more accurate, stable, and efficient segmentation
   **Grace**, **Yang Li**, **Yangyi Li**, **Cimeng Chen**  
   Manage the dataset labeling workflow and quality control. Coordinate the use of SegMATE and Photoshop to create high-quality binary masks and maintain consistency across datasets from multiple sources.
 
-  **Technical Advisor:**  
+  **Technical developer:**  
   **Zhizhao Sun**  
-  Provides technical guidance on model development, evaluation, and interpretation. Offers expert feedback on experiment design, system architecture, and research direction.
+  Worked on some labelling and development/training of the model.
   
-- Access instructions for repositories, servers, and cloud resources.
-
 ### 2.3 Project SECRETS
 - Secure credentials, API keys, or environment variables required for operation.  
 - Storage locations for sensitive or restricted data.  
