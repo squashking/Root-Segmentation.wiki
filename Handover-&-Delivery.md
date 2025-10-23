@@ -24,7 +24,7 @@ _This can be found through the following:_
 
 ### 2.2 Key Information for New Team Members
 - Summary of current progress and remaining tasks.  
-- Known technical dependencies and environment setup details.  
+- [Known technical dependencies and environment setup details](https://github.com/squashking/Root-Segmentation/blob/main/RPT/README.md).  
 - Key contacts and roles (e.g., client liaison, lead researcher, technical advisor).  
 - Access instructions for repositories, servers, and cloud resources.
 
