@@ -34,8 +34,8 @@ OUR PRODUCT adapts and validates proven research methods specifically to in situ
 | Deliverable | Sprint | Due Date |
 | ----------- | ------ | -------- | 
 | Familiraise with existing research | Sprint 4 | 7th Aug 2025 |
-| Configure and Train Models | Sprint 5 | 28th Aug 2025 |
-| Evaluate and Improve tools | Sprint 5-6 | 2nd Oct 2025 |
+| Labelling datasets | Sprint 5 | 28th Aug 2025 |
+| Configure and Train Models/Evaluate and Improve tools | Sprint 5-6 | 2nd Oct 2025 |
 | Document and Report findings | Sprint 6 | 23rd Oct 2025 |
 
 # User Stories
