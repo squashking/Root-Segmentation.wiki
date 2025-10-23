@@ -18,16 +18,16 @@ OUR PRODUCT adapts and validates proven research methods specifically to in situ
 
 # Project Team
 
-| Team member | Role |
-| ----------- | ---- |
-| Cimeng | Researcher, Developer |
-| David | Project Manager, Spokesperson |
-| Grace | Researcher, Developer, Spokesperson |
-| Songshen | Researcher, Developer |
-| Yang | Researcher, Developer |
-| YangYi | Researcher, Developer |
-| Yihui | Researcher, Developer |
-| Zhizhao | Researcher, Developer |
+| Team member | Github | Role |
+| ----------- | ------ | ---- |
+| Cimeng |  | Researcher, Developer |
+| David | davidflocondezo | Project Manager, Spokesperson |
+| Grace |  | Researcher, Developer, Spokesperson |
+| Songshen |  | Researcher, Developer |
+| Yang |  | Researcher, Developer |
+| YangYi |  | Researcher, Developer |
+| Yihui |  | Researcher, Developer |
+| Zhizhao |  | Researcher, Developer |
 
 # Milestones
 
