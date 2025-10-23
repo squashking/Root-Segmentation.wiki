@@ -25,6 +25,7 @@
 
 ### Paper1 Group
 _RPT Group (Zhizhao, Simon, Grace)_
+
 **Research Paper:** RPT: An integrated root phenotyping toolbox for segmenting and quantifying root system architecture
 **Research Github:** https://github.com/shijiawei124/RPT
 
@@ -40,6 +41,7 @@ _RPT Group (Zhizhao, Simon, Grace)_
 
 ### Paper2 Group
 _Enlighten Group (Yangyi, Yihui, Yang)_
+
 **Research Paper:** [Application of Improved UNet and EnglightenGAN for Segmentation and Reconstruction of In Situ Roots](https://www.sciencedirect.com/science/article/pii/S2643651524001638)
 **Research Github:** https://github.com/jiwd123/improved_unet
 
@@ -49,10 +51,12 @@ _Enlighten Group (Yangyi, Yihui, Yang)_
 3. The model works with images provided by the paper
 4. But it doesn’t work with images provided by our client
 5. Problem and Risk: The code contains only the first UNet model, but the EnlightenGAN and the second UNet are missing, which might be why it doesn’t work with our images.
-6. Next step: Fill the gap between the paper and the code, then test again to re-evaluate the model
+6. Next step: Switch to use the RPT model instead.
 
 ### Paper3 Group
 _Further Research Group (Songshen)_
+
+**Research Summary:**(https://drive.google.com/file/d/1qejUiGR3d73AsEM71IRtws-SCqzZa0Ho/view?usp=sharing)
 
 **Findings**
 1. If required, we can switch to using the Chen (2024) research paper, as it is good with accuracy, speed and occlusion.
