@@ -38,6 +38,12 @@ OUR PRODUCT adapts and validates proven research methods specifically to in situ
 | Configure and Train Models/Evaluate and Improve tools | Sprint 5-6 | 2nd Oct 2025 |
 | Document and Report findings | Sprint 6 | 23rd Oct 2025 |
 
+# Project Video
+[![Project video](http://img.youtube.com/vi/defmbYtnAaI/0.jpg)](http://www.youtube.com/watch?v=defmbYtnAaI "Team Leaf Project Video")
+
+# Project Poster
+Our project poster can be found here: [Poster link](https://drive.google.com/file/d/1q7v2w8J5HdnTCUKv1eVV6DYGKmRI_14f/view?usp=sharing)
+
 # User Stories
 <img width="905" height="552" alt="Screenshot 2025-08-28 at 2 38 32 pm" src="https://github.com/user-attachments/assets/59c82987-b87a-4d7b-b452-3dd8e41d74f6" />
 
