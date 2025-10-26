@@ -15,8 +15,8 @@
 # Sprint 5
 
 ## identified Risk #1
-**Risk** Client heavily underestimates the labelling workload.
-**Mitigation Strategy:** We redesigned the labelling workflow by combining SegMATE, Photoshop, and ControlNet preprocessing, etc, which reduced average labelling time per image while maintaining high accuracy.
+**Risk** Client heavily underestimates the labelling workload.<br/>
+**Mitigation Strategy:** We redesigned the labelling workflow by combining SegMATE, Photoshop, and ControlNet preprocessing, etc, which reduced average labelling time per image while maintaining high accuracy.<br/>
 
 # Sprint 6
 
