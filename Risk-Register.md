@@ -15,7 +15,8 @@
 # Sprint 5
 
 ## identified Risk #1
-**Risk** Client doesn't provide data on time.
+**Risk** Client heavily underestimates the labelling workload.
+**Mitigation Strategy:** We redesigned the labelling workflow by combining SegMATE, Photoshop, and ControlNet preprocessing, etc, which reduced average labelling time per image while maintaining high accuracy.
 
 # Sprint 6
 
@@ -25,7 +26,7 @@
 
 ## identified Risk #2
 **Risk** RPT model cannot be trained with our dataset<br/>
-**Mitigation Strategy:** If this is the case, then we can pivot to using pedalseq because RPT is based on an enhanced version of pedalseq so the results will not be too catastrophically different.
+**Mitigation Strategy:** If this is the case, then we can pivot to using paddleseg because RPT is based on an enhanced version of paddleseg so the results will not be too catastrophically different.
 
 ## identified Risk #3
 **Risk** Scope creep - Client asks for more deliverables or changes their expectations last minute.<br/>
